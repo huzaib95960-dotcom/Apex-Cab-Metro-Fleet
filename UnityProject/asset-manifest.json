@@ -1,0 +1,205 @@
+{
+  "schema_version": "10.0.0",
+  "project_dir": "ApexCabMetroFleet",
+  "asset_count": 22,
+  "assets": [
+    {
+      "id": "asset_002_sfx_collision",
+      "path": "Assets/Resources/Audio/sfx_collision.wav",
+      "sha256": "fbf2efdec9d20022588118762161e3bfa71fb05ebec3c4140bef6ce521e0ca03",
+      "size_bytes": 13274,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_004_sfx_dropoff_cash",
+      "path": "Assets/Resources/Audio/sfx_dropoff_cash.wav",
+      "sha256": "03f0e13ee2c803c9e0cff650c8a0b00e754734ce2b7159d5edc39d718cfbb20e",
+      "size_bytes": 33118,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_006_sfx_engine_loop",
+      "path": "Assets/Resources/Audio/sfx_engine_loop.wav",
+      "sha256": "0845fc900295904fb52d6e60ba682813155e9dc210e1c0598b4449755bd6d74b",
+      "size_bytes": 88244,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_008_sfx_horn",
+      "path": "Assets/Resources/Audio/sfx_horn.wav",
+      "sha256": "0c533580969c807e91eb7747f30f361557930bc5e3db594514aba00eb81cf177",
+      "size_bytes": 18566,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_010_sfx_nitro",
+      "path": "Assets/Resources/Audio/sfx_nitro.wav",
+      "sha256": "e6203c19f634fe3a6c4224a8575a2d127ea3d465cc4f25f267fb990cbd6a834c",
+      "size_bytes": 28708,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_012_sfx_pickup",
+      "path": "Assets/Resources/Audio/sfx_pickup.wav",
+      "sha256": "65b11b1c4416acc29b806b7d42217669d4698be003c08cbefc2bb8a79fb94494",
+      "size_bytes": 19888,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_014_sfx_tire_drift",
+      "path": "Assets/Resources/Audio/sfx_tire_drift.wav",
+      "sha256": "b062c1b87569b09616b3a335515fc5143c117563d4c8fa525d1d35551fedbd1e",
+      "size_bytes": 66194,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_018_building_concrete_albedo",
+      "path": "Assets/Resources/Textures/building_concrete_albedo.png",
+      "sha256": "b39039e1e10f803f16b0b0bebce0d350b4ab741f7fb83cc8939cba4fcf8f2449",
+      "size_bytes": 401422,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_020_building_concrete_emission",
+      "path": "Assets/Resources/Textures/building_concrete_emission.png",
+      "sha256": "60e13fdcd16d28ff4437e5cbab9dfbc0e9c2f99d89d464690f9dd824415655ec",
+      "size_bytes": 4422,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_022_building_glass_albedo",
+      "path": "Assets/Resources/Textures/building_glass_albedo.png",
+      "sha256": "d50e28d38499878bb011741ac063be5325efc01e17c49011be0ab8eccba06b3b",
+      "size_bytes": 7176,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_024_building_glass_emission",
+      "path": "Assets/Resources/Textures/building_glass_emission.png",
+      "sha256": "b055bc9b7b76d46a28efd4425440514cf202cbb456ec78390b9518afed8cc2b0",
+      "size_bytes": 5885,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_026_intersection_asphalt_albedo",
+      "path": "Assets/Resources/Textures/intersection_asphalt_albedo.png",
+      "sha256": "84e7bd2b2920431cc85c6c6ff489acf2472ae92e1c8052af763c45a9f4721352",
+      "size_bytes": 1474082,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_028_park_grass_albedo",
+      "path": "Assets/Resources/Textures/park_grass_albedo.png",
+      "sha256": "53f116e9bca03d3de22ae42740b87895daf5ef6f9c97681371b3fc267675228a",
+      "size_bytes": 427019,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_030_road_asphalt_albedo",
+      "path": "Assets/Resources/Textures/road_asphalt_albedo.png",
+      "sha256": "a8ba38ae0beee3c0e352265bafe56d590553f9955d879df6b2addd282cf1bf0b",
+      "size_bytes": 1789632,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_032_road_asphalt_normal",
+      "path": "Assets/Resources/Textures/road_asphalt_normal.png",
+      "sha256": "e99326595412ce9196034cbfa800c9fcf817e8ddf0f896d0cf3db3e3db847a5c",
+      "size_bytes": 3127240,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_034_sidewalk_paver_albedo",
+      "path": "Assets/Resources/Textures/sidewalk_paver_albedo.png",
+      "sha256": "04e77294843e99b72c3d041d05d95d3a89389a75160d51ccdf1a29fca5ed122b",
+      "size_bytes": 292789,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_036_sidewalk_paver_normal",
+      "path": "Assets/Resources/Textures/sidewalk_paver_normal.png",
+      "sha256": "f9f00324813838f96212b782513bb402e81a6cee596903f79aa134d90ace92de",
+      "size_bytes": 608093,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_040_boxy-off-roader",
+      "path": "Assets/Resources/Vehicles/boxy-off-roader.glb",
+      "sha256": "e05c64f1b8f131c1a1d88d55c506afc008bbd5378a8523123dc006c5812aba7e",
+      "size_bytes": 5009344,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_042_luxury-limousine",
+      "path": "Assets/Resources/Vehicles/luxury-limousine.glb",
+      "sha256": "24e1f842ff96a02e149367f7cc8776ef4d7e05d20f7ec94f6845887077effaab",
+      "size_bytes": 4097912,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_044_mid-engine-supercar",
+      "path": "Assets/Resources/Vehicles/mid-engine-supercar.glb",
+      "sha256": "153bb0ff391dbcd816acb2f22cec30e212f65fffd6477ed903a20783cfbc2e3a",
+      "size_bytes": 4001228,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_046_pickup-truck",
+      "path": "Assets/Resources/Vehicles/pickup-truck.glb",
+      "sha256": "9d6b2e33af0d37bf42b2e7af850949f4efd0ddbb9a88077812d152d8b4c1c3eb",
+      "size_bytes": 273012,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    },
+    {
+      "id": "asset_048_sports-car",
+      "path": "Assets/Resources/Vehicles/sports-car.glb",
+      "sha256": "e802a66e1f73d3e35b5d2462656b6e8d30a8e36d229e1776b082a82f955b94d2",
+      "size_bytes": 252528,
+      "license": "UNKNOWN",
+      "rights_status": "UNVERIFIED",
+      "release_blocked_reason": "Manual verification of license, attribution, commercial-use, and redistribution required."
+    }
+  ]
+}

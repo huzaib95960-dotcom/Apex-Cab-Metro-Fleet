@@ -1,0 +1,12 @@
+{
+  "schema_version": "9.0.0",
+  "authority": "game-dev-orchestrator",
+  "project_name": "Apex Cab: Metro Fleet",
+  "created_at": "2026-12-03T11:04:15.598885+00:00",
+  "primary_engine": "unity",
+  "canonical_adapter": "adapter-unity",
+  "target_platform": "desktop",
+  "delivery_state": "DESIGN_ONLY",
+  "checkpoints": [],
+  "known_blockers": []
+}

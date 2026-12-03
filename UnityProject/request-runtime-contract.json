@@ -1,0 +1,49 @@
+{
+  "schema_version": "9.0.0",
+  "project_name": "Apex Cab: Metro Fleet",
+  "created_at": "2026-12-03T11:04:15.598885+00:00",
+  "engine_id": "unity",
+  "platform": "desktop",
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "original_text": "Ready-to-open Unity 6 URP 3D project ZIP with zero missing scripts or GUIDs",
+      "acceptance_predicate": "Player-visible runtime behavior verified for: Ready-to-open Unity 6 URP 3D project ZIP with zero missing scripts or GUIDs",
+      "owner": "adapter-unity",
+      "artifacts": [],
+      "tests": [],
+      "evidence": [],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "REQ-002",
+      "original_text": "All 5 uploaded GLB car models integrated with auto-scaling, grounding, and wheel animation",
+      "acceptance_predicate": "Player-visible runtime behavior verified for: All 5 uploaded GLB car models integrated with auto-scaling, grounding, and wheel animation",
+      "owner": "adapter-unity",
+      "artifacts": [],
+      "tests": [],
+      "evidence": [],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "REQ-003",
+      "original_text": "High-graphics 4-district 3D metropolis with procedural 1024px PBR textures, day/night/rain, and post-processing",
+      "acceptance_predicate": "Player-visible runtime behavior verified for: High-graphics 4-district 3D metropolis with procedural 1024px PBR textures, day/night/rain, and post-processing",
+      "owner": "adapter-unity",
+      "artifacts": [],
+      "tests": [],
+      "evidence": [],
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "REQ-004",
+      "original_text": "Complete taxi gameplay loop: 5 vehicle tiers, passenger fares, GPS arrow, minimap, AI traffic, garage, audio, and save/load",
+      "acceptance_predicate": "Player-visible runtime behavior verified for: Complete taxi gameplay loop: 5 vehicle tiers, passenger fares, GPS arrow, minimap, AI traffic, garage, audio, and save/load",
+      "owner": "adapter-unity",
+      "artifacts": [],
+      "tests": [],
+      "evidence": [],
+      "status": "NOT_RUN"
+    }
+  ]
+}

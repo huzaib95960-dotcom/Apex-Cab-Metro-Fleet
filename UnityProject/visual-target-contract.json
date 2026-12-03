@@ -1,0 +1,20 @@
+{
+  "schema_version": "9.0.0",
+  "project_name": "Apex Cab: Metro Fleet",
+  "dimension": "3d",
+  "art_style": "high-detail-urp-pbr",
+  "target_platform": "desktop",
+  "budgets": {
+    "target_fps": 60,
+    "max_draw_calls": 600,
+    "max_texture_resolution": 2048,
+    "placeholder_geometry_allowed_for_release": false
+  },
+  "visual_qa_gates": [
+    "first_visible_frame_non_blank",
+    "lighting_and_silhouette_readability",
+    "ui_hud_safe_area_and_contrast",
+    "consistent_material_and_scale_language"
+  ],
+  "status": "NOT_RUN"
+}
