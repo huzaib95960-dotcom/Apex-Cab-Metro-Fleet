@@ -3,22 +3,47 @@ name: Prepare Unity project source
 on:
   workflow_dispatch:
 
+# Default to read-only. Only the extraction job receives write access.
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   extract-project:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4; pinned to verified commit
+        with:
+          persist-credentials: true
 
-      - name: Extract Unity project from uploaded ZIP
+      - name: Validate and extract Unity project archive
         shell: bash
+        env:
+          GIT_TERMINAL_PROMPT: "0"
         run: |
           set -euo pipefail
           ZIP="ApexCabMetroFleet_Android_Patched_Source.zip"
           test -f "$ZIP" || { echo "Missing source archive: $ZIP"; exit 1; }
+
+          # Reject archive paths that escape the extraction directory and symlink entries.
+          python3 - "$ZIP" <<'PY'
+          import pathlib, stat, sys, zipfile
+          archive_path = sys.argv[1]
+          with zipfile.ZipFile(archive_path) as archive:
+              for item in archive.infolist():
+                  name = item.filename.replace("\\", "/")
+                  path = pathlib.PurePosixPath(name)
+                  if path.is_absolute() or (path.parts and ":" in path.parts[0]) or ".." in path.parts:
+                      raise SystemExit("Rejected unsafe path in source archive.")
+                  mode = item.external_attr >> 16
+                  if stat.S_ISLNK(mode):
+                      raise SystemExit("Rejected symlink in source archive.")
+          PY
+
+          rm -rf /tmp/apex-unpack
           mkdir -p /tmp/apex-unpack
           unzip -q "$ZIP" -d /tmp/apex-unpack
           PROJECT_SETTINGS="$(find /tmp/apex-unpack -type f -path '*/ProjectSettings/ProjectVersion.txt' -print -quit)"
@@ -27,10 +52,21 @@ jobs:
             exit 1
           fi
           PROJECT_ROOT="${PROJECT_SETTINGS%/ProjectSettings/ProjectVersion.txt}"
+          rm -rf UnityProject
           mkdir -p UnityProject
           cp -a "$PROJECT_ROOT/." UnityProject/
           test -f UnityProject/ProjectSettings/ProjectVersion.txt
           echo "Unity project extracted to UnityProject/"
+
+      - name: Check staged changes for common credential patterns
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add UnityProject/
+          if git diff --cached --unified=0 | grep -Eiq '^\\+.*(gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY)'; then
+            echo "Potential credential detected in staged Unity files; refusing to commit."
+            exit 1
+          fi
 
       - name: Commit extracted project files
         shell: bash
@@ -38,7 +74,6 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add UnityProject/
           if git diff --cached --quiet; then
             echo "No source changes to commit."
           else
