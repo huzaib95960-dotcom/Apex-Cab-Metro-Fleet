@@ -63,7 +63,7 @@ jobs:
         run: |
           set -euo pipefail
           git add UnityProject/
-          if git diff --cached --unified=0 | grep -Eiq '^\\+.*(gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY)'; then
+          if git diff --cached --unified=0 | grep -Eiq '^\+.*(gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY)'; then
             echo "Potential credential detected in staged Unity files; refusing to commit."
             exit 1
           fi
